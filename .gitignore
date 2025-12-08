@@ -1,0 +1,9 @@
+.env
+playwright-report
+test-results
+node_modules
+debug_output_2.txt
+debug_output.txt
+debug_output_3.txt
+woo_test_output.txt
+test_output.txt
